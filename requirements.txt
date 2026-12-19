@@ -1,0 +1,4 @@
+openpyxl>=3.1
+
+# 可选：图片订单 OCR（未安装时文本 / Excel 导入不受影响）
+# rapidocr-onnxruntime==1.4.4
